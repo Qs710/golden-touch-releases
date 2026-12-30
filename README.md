@@ -1,6 +1,6 @@
 # اللمسة الذهبية — ملفات التحميل
 
-الإصدار 1.12.1 — الحجوزات تصل إلى تطبيق الإدارة.
+الإصدار 1.13.0 — الحجوزات تصل إلى تطبيق الإدارة.
 
 - [تطبيق المراجعين](https://raw.githubusercontent.com/Qs710/golden-touch-releases/main/golden-patient.apk)
 - [تطبيق الدكتور](https://raw.githubusercontent.com/Qs710/golden-touch-releases/main/golden-admin.apk)
